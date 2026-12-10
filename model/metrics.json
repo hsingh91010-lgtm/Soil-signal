@@ -1,0 +1,6 @@
+{
+    "accuracy": 0.9931818181818182,
+    "training_records": 1760,
+    "testing_records": 440,
+    "crop_categories": 22
+}

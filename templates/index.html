@@ -1,0 +1,73 @@
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soil Signal | Smart Agriculture</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--green:#237747;--dark:#153d2b;--muted:#526b59;--light:#f4f8ef}
+body{font-family:Arial,sans-serif;background:var(--light);color:var(--dark);line-height:1.6}
+a{color:inherit;text-decoration:none} a:focus-visible{outline:3px solid #d6a83e;outline-offset:5px}
+.wrap{width:min(1160px,90%);margin:auto}
+header{background:white;border-bottom:1px solid #dce8d9}
+nav{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:80px;flex-wrap:wrap;padding:15px 0}
+.logo{font-size:25px;font-weight:800;color:var(--green)}
+.links{display:flex;gap:24px;align-items:center;flex-wrap:wrap;font-weight:bold;font-size:15px}
+.links a:hover,.links .active{color:var(--green)}
+.links .active{border-bottom:2px solid var(--green)}
+.hero{background:linear-gradient(125deg,#e8f3df,#f8faf3);padding:80px 0 100px}
+.hero-grid{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:55px}
+.eyebrow{font-size:12px;letter-spacing:2px;font-weight:800;color:var(--green);margin-bottom:16px}
+h1{font-size:clamp(38px,5.5vw,70px);line-height:1.08;letter-spacing:-2px;margin-bottom:24px}h1 span{color:var(--green)}
+.hero p{font-size:18px;color:var(--muted);max-width:580px;margin-bottom:28px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-block;background:var(--green);color:white;padding:14px 24px;border-radius:9px;font-weight:bold;transition:background .2s}.btn:hover{background:#185c35}.secondary{background:transparent;color:var(--green);border:1px solid #9bbba2}.secondary:hover{background:#dcebd6}
+.visual{background:#173d2a;color:white;border-radius:24px;padding:30px;box-shadow:0 20px 50px #173d2a25;position:relative;overflow:hidden}
+.visual small{color:#c3dfbd;letter-spacing:1px}.visual h2{font-size:25px;margin:8px 0 18px}.visual svg{display:block;width:100%;height:auto;max-height:230px}.visual-bottom{border-top:1px solid #ffffff30;padding-top:16px;margin-top:15px;color:#d9ebd2;font-size:14px}
+.stats{position:relative;margin-top:-40px;display:grid;grid-template-columns:repeat(4,1fr);background:white;border:1px solid #e0eadc;border-radius:18px;box-shadow:0 12px 35px #173d2a0d;padding:25px 10px;text-align:center}.stat{padding:10px;border-right:1px solid #e0eadc}.stat:last-child{border:0}.stat strong{display:block;color:var(--green);font-size:clamp(25px,3vw,36px);line-height:1.3}.stat span{font-size:13px;color:var(--muted)}
+.section{padding:80px 0}.heading{text-align:center;max-width:660px;margin:0 auto 36px}.heading h2,.cta h2{font-size:clamp(27px,4vw,38px);line-height:1.2;margin-bottom:14px;letter-spacing:-.7px}.heading p,.card p,.step p{color:var(--muted)}
+.cards,.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{background:white;border:1px solid #e0eadc;border-radius:16px;padding:28px;box-shadow:0 5px 20px #173d2a06}.icon{background:#e8f3df;border-radius:12px;width:54px;height:54px;display:grid;place-items:center;font-size:27px;margin-bottom:18px}.card h3,.step h3{margin-bottom:8px;font-size:20px}
+.how{background:#eaf3e5}.step{padding:15px 20px;text-align:center}.number{display:grid;place-items:center;margin:0 auto 18px;width:48px;height:48px;border-radius:50%;background:var(--green);color:white;font-weight:bold;font-size:20px}
+.cta{background:var(--dark);color:white;text-align:center;border-radius:22px;padding:55px 24px}.cta p{color:#d0e5cf;margin-bottom:24px}.cta .btn{background:#d7edbb;color:var(--dark)}.cta .btn:hover{background:white}.disclaimer{text-align:center;font-size:13px;color:var(--muted);margin-top:20px}
+footer{background:#102f21;color:#d4e5d2;padding:30px 0}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-size:14px}.footer-inner a{margin-right:15px}.footer-inner a:hover{text-decoration:underline}
+@media(max-width:800px){.hero-grid{grid-template-columns:1fr;gap:30px}.hero{padding:55px 0 80px}.cards,.steps{grid-template-columns:1fr}.section{padding:55px 0}.visual{max-width:520px}.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid #e0eadc}}
+@media(max-width:480px){nav{justify-content:center}.links{justify-content:center;gap:15px;font-size:13px}.logo{width:100%;text-align:center}.hero h1{letter-spacing:-1px}.actions .btn{width:100%;text-align:center}.visual{padding:20px}.footer-inner{justify-content:center;text-align:center}}
+</style>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Main navigation">
+<a class="logo" href="/">🌱 Soil Signal</a>
+<div class="links"><a class="active" aria-current="page" href="/">Home</a><a href="/about">About</a><a href="/predict">Predict</a><a href="/performance">Performance</a></div>
+</nav></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+<div><div class="eyebrow">SMART AGRICULTURE · MACHINE LEARNING</div>
+<h1>Grow smarter.<br>Harvest <span>better.</span></h1>
+<p>Turn soil and climate data into informed crop choices. Soil Signal uses machine learning to recommend crops suited to the conditions you provide.</p>
+<div class="actions"><a class="btn" href="/predict">Start Crop Prediction →</a><a class="btn secondary" href="/performance">Explore Model Performance</a></div></div>
+<div class="visual"><small>SOIL SIGNAL / SMART FARMING</small><h2>From soil to insight.</h2>
+<svg viewBox="0 0 360 210" role="img" aria-label="Stylized seedling growing above layers of soil" xmlns="http://www.w3.org/2000/svg">
+<circle cx="180" cy="90" r="80" fill="#28563b"/><circle cx="180" cy="90" r="61" fill="none" stroke="#88b87c" stroke-dasharray="4 8"/>
+<rect x="20" y="142" width="320" height="55" rx="12" fill="#96754c"/><path d="M20 163 Q100 145 180 163 T340 163 V185 Q340 197 328 197 H32 Q20 197 20 185Z" fill="#6d5137"/>
+<path d="M180 148 Q176 100 180 56" fill="none" stroke="#b5df91" stroke-width="7" stroke-linecap="round"/><path d="M180 102 Q117 105 108 57 Q164 48 180 102" fill="#83b96a"/><path d="M180 78 Q185 25 250 27 Q241 80 180 78" fill="#c6e9a0"/><path d="M180 146 L155 178 M180 146 L201 184 M180 151 L180 190" stroke="#d7bb87" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g fill="#d7edbb"><circle cx="65" cy="80" r="5"/><circle cx="292" cy="96" r="5"/><circle cx="276" cy="44" r="3"/></g>
+</svg><div class="visual-bottom">Soil nutrients + Climate conditions → Crop recommendations</div></div>
+</div></section>
+<section class="wrap stats" aria-label="Model statistics"><div class="stat"><strong>99.32%</strong><span>Test accuracy</span></div><div class="stat"><strong>22</strong><span>Crop categories</span></div><div class="stat"><strong>300</strong><span>Decision trees</span></div><div class="stat"><strong>7</strong><span>Input parameters</span></div></section>
+<section class="section wrap"><div class="heading"><div class="eyebrow">WHY SOIL SIGNAL</div><h2>Better information. Better decisions.</h2><p>Technology and agriculture working together to support informed crop selection.</p></div>
+<div class="cards"><article class="card"><div class="icon" aria-hidden="true">🌱</div><h3>Soil Analysis</h3><p>Evaluate nitrogen, phosphorus, potassium and soil pH alongside important climate parameters.</p></article><article class="card"><div class="icon" aria-hidden="true">🤖</div><h3>AI Recommendations</h3><p>Use a trained Random Forest model to identify suitable crop options from 22 categories.</p></article><article class="card"><div class="icon" aria-hidden="true">📊</div><h3>Understand Your Results</h3><p>Explore model confidence scores, alternative crop recommendations and general cultivation information.</p></article></div></section>
+<section class="section how"><div class="wrap"><div class="heading"><div class="eyebrow">HOW IT WORKS</div><h2>Three steps to crop insights</h2></div><div class="steps"><article class="step"><div class="number">1</div><h3>Enter your data</h3><p>Provide seven soil and climate measurements.</p></article><article class="step"><div class="number">2</div><h3>Analyze conditions</h3><p>The machine learning model evaluates your inputs.</p></article><article class="step"><div class="number">3</div><h3>Explore recommendations</h3><p>View suggested crops and their cultivation information.</p></article></div></div></section>
+<section class="section wrap"><div class="cta"><h2>Ready to discover your next crop?</h2><p>Start your smart farming journey with Soil Signal.</p><a class="btn" href="/predict">Try Soil Signal Now →</a></div><p class="disclaimer">Test accuracy reflects the held-out dataset, not guaranteed field performance. Recommendations are informational and do not guarantee crop yield.</p></section>
+</main>
+<footer><div class="wrap footer-inner"><div>© 2026 Soil Signal | Smart Agriculture Through AI</div><div><a href="/about">About</a><a href="/predict">Predict</a><a href="/performance">Performance</a></div></div></footer>
+</body>
+</html>
+
+
+
+
